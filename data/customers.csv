@@ -1,0 +1,16 @@
+customer_id,name,age,country,segment,registration_date
+1,Ana Souza,31,Brazil,Premium,2021-03-15
+2,Bruno Lima,24,Brazil,Standard,2022-07-20
+3,Carla Mendes,28,Brazil,Premium,2021-11-02
+4,Diego Ferreira,35,Mexico,Standard,2020-05-18
+5,Elena Costa,22,Brazil,Standard,2023-01-10
+6,Felipe Rocha,41,Argentina,Premium,2019-08-30
+7,Gabriela Nunes,29,Brazil,Standard,2022-03-05
+8,Hugo Martins,33,Mexico,Premium,2020-12-22
+9,Isabela Castro,26,Brazil,Standard,2023-06-14
+10,João Alves,38,Brazil,Premium,2021-09-01
+11,Karen Silva,27,Argentina,Standard,2022-11-17
+12,Lucas Pereira,31,Brazil,Premium,2020-04-09
+13,Mariana Gomes,25,Brazil,Standard,2023-02-28
+14,Nicolas Ramos,44,Mexico,Premium,2019-03-11
+15,Olivia Torres,30,Brazil,Standard,2022-08-19

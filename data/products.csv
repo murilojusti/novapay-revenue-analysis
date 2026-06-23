@@ -1,0 +1,10 @@
+product_id,product_name,category,monthly_fee,cashback_pct,credit_limit
+1,Gold Card,Credit Card,49.90,1.5,10000
+2,Black Card,Credit Card,149.90,3.0,50000
+3,Basic Card,Credit Card,0.00,0.5,3000
+4,Personal Loan 12x,Loan,0.00,0.0,0
+5,Personal Loan 24x,Loan,0.00,0.0,0
+6,Investment Account,Investment,0.00,0.0,0
+7,Digital Savings,Investment,0.00,0.0,0
+8,Insurance Basic,Insurance,29.90,0.0,0
+9,Insurance Premium,Insurance,79.90,0.0,0
